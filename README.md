@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1193-monthly-transactions-i](https://github.com/dhruvvpradhan/DSA/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1211-queries-quality-and-percentage](https://github.com/dhruvvpradhan/DSA/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/dhruvvpradhan/DSA/tree/main/1633-percentage-of-users-attended-a-contest/) | Easy |
 ## Math

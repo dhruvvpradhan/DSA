@@ -83,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/dhruvvpradhan/DSA/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0086-partition-list](https://github.com/dhruvvpradhan/DSA/tree/main/0086-partition-list/) | Medium |
+| [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruvvpradhan/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -233,4 +235,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvvpradhan/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->

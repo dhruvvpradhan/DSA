@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/dhruvvpradhan/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dhruvvpradhan/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dhruvvpradhan/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/dhruvvpradhan/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/dhruvvpradhan/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/dhruvvpradhan/DSA/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 ## Bit Manipulation
@@ -82,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2243-calculate-digit-sum-of-a-string](https://github.com/dhruvvpradhan/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/dhruvvpradhan/DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dhruvvpradhan/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/dhruvvpradhan/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/dhruvvpradhan/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -167,6 +169,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dhruvvpradhan/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dhruvvpradhan/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/dhruvvpradhan/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -184,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruvvpradhan/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/dhruvvpradhan/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |

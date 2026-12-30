@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/dhruvvpradhan/DSA/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dhruvvpradhan/DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruvvpradhan/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvvpradhan/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/dhruvvpradhan/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/dhruvvpradhan/DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -66,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/dhruvvpradhan/DSA/tree/main/0067-add-binary/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/dhruvvpradhan/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruvvpradhan/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dhruvvpradhan/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dhruvvpradhan/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/dhruvvpradhan/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -187,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruvvpradhan/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/dhruvvpradhan/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruvvpradhan/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/dhruvvpradhan/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -252,4 +255,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/dhruvvpradhan/DSA/tree/main/0146-lru-cache/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dhruvvpradhan/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
